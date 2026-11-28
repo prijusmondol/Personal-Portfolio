@@ -1,4 +1,4 @@
-{
+﻿{
   "version": "1.0",
   "updated_at": "2026-11-15T14:14:12.728Z",
   "tables": {
@@ -15,10 +15,10 @@
         "honor": "Dean's List",
         "lab_role": "Research Assistant & Lab Systems Coordinator (Remote)",
         "lab_affiliation": "Computation Informatics & Machine Intelligence Lab (CIMILab), University of Missouri, USA",
-        "lab_url": "https://pronad1.github.io/CIMILab/index.html",
+        "lab_url": "https://prijusmondol.github.io/CIMILab/index.html",
         "email": "prosenjit1156@gmail.com",
         "phone": "+880 1315747034",
-        "portfolio_url": "https://pronad1.github.io/Personal-Portfolio/",
+        "portfolio_url": "https://prijusmondol.github.io/Personal-Portfolio/",
         "created_at": "2026-11-15T12:34:57.675Z",
         "updated_at": "2026-11-15T13:56:29.491Z"
       }
@@ -120,7 +120,7 @@
         "id": "exp-1",
         "role": "Research Assistant & Lab Systems Coordinator",
         "organization": "Computation Informatics & Machine Intelligence Lab (CIMILab)",
-        "org_url": "https://pronad1.github.io/CIMILab/index.html",
+        "org_url": "https://prijusmondol.github.io/CIMILab/index.html",
         "location": "University of Missouri, USA (Remote)",
         "period_start": "August 2025",
         "period_end": "Present",
@@ -226,7 +226,7 @@
           "Medical AI",
           "Grad-CAM"
         ],
-        "github_url": "https://github.com/pronad1/NeuroVision",
+        "github_url": "https://github.com/prijusmondol/NeuroVision",
         "demo_url": "",
         "live_url": "",
         "awards": "First Prize at PSTU IT Carnival 2025",
@@ -245,7 +245,7 @@
           "Raspberry Pi",
           "OpenCV"
         ],
-        "github_url": "https://github.com/pronad1/TrashBot",
+        "github_url": "https://github.com/prijusmondol/TrashBot",
         "demo_url": "https://youtube.com/shorts/o1WTMZHI7-w",
         "live_url": "",
         "awards": "",
@@ -264,7 +264,7 @@
           "Dart",
           "Mobile"
         ],
-        "github_url": "https://github.com/pronad1/Flutter/tree/main/software",
+        "github_url": "https://github.com/prijusmondol/Flutter/tree/main/software",
         "demo_url": "https://youtu.be/6uswFRk_Srs",
         "live_url": "",
         "awards": "",
@@ -283,9 +283,9 @@
           "Data Structures",
           "Web"
         ],
-        "github_url": "https://github.com/pronad1/Graph-Visualizations",
+        "github_url": "https://github.com/prijusmondol/Graph-Visualizations",
         "demo_url": "",
-        "live_url": "https://pronad1.github.io/Graph-Visualizations/",
+        "live_url": "https://prijusmondol.github.io/Graph-Visualizations/",
         "awards": "",
         "status": "published",
         "display_order": 3,
@@ -321,7 +321,7 @@
           "Laravel",
           "Web"
         ],
-        "github_url": "https://github.com/pronad1/Web-Project",
+        "github_url": "https://github.com/prijusmondol/Web-Project",
         "demo_url": "",
         "live_url": "",
         "awards": "",
@@ -340,7 +340,7 @@
           "Management System",
           "Healthcare"
         ],
-        "github_url": "https://github.com/pronad1/Blood_Bank_Project",
+        "github_url": "https://github.com/prijusmondol/Blood_Bank_Project",
         "demo_url": "",
         "live_url": "",
         "awards": "",
@@ -782,8 +782,8 @@
         "id": "prof-1",
         "platform": "github",
         "label": "GitHub",
-        "url": "https://github.com/pronad1",
-        "handle": "pronad1",
+        "url": "https://github.com/prijusmondol",
+        "handle": "prijusmondol",
         "display_order": 0,
         "created_at": "2026-11-15T12:34:40.273Z"
       },
@@ -899,7 +899,7 @@
         "id": "prof-14",
         "platform": "cimilab",
         "label": "CIMILab",
-        "url": "https://pronad1.github.io/CIMILab/index.html",
+        "url": "https://prijusmondol.github.io/CIMILab/index.html",
         "handle": "",
         "display_order": 13,
         "created_at": "2026-11-15T12:34:40.273Z"
@@ -908,7 +908,7 @@
         "id": "prof-15",
         "platform": "portfolio",
         "label": "Portfolio",
-        "url": "https://pronad1.github.io/Personal-Portfolio/",
+        "url": "https://prijusmondol.github.io/Personal-Portfolio/",
         "handle": "",
         "display_order": 14,
         "created_at": "2026-11-15T12:34:40.273Z"

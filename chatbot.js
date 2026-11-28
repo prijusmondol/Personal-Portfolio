@@ -1,4 +1,4 @@
-// ============================================================
+﻿// ============================================================
 //  Prosen's AI — Chatbot Engine
 //  Local RAG-style retrieval + Gemini API (serverless)
 //  Version: 2.0
@@ -207,7 +207,7 @@
       // ── PUBLICATIONS ─────────────────────────────────────────
       if (intent === 'publications') {
         const pubs = KB.publications;
-        return `**Publications (${pubs.length} papers):**\n\n**[1] ${pubs[0].title}**\n📄 *${pubs[0].venue}*\n✅ **${pubs[0].status}** — ${pubs[0].publisher}\n🔗 [IEEE Xplore](${pubs[0].url})\n\n**[2] ${pubs[1].title}**\n🏛️ *${pubs[1].venue}*\n🇫🇷 **${pubs[1].status}** — ${pubs[1].authorPosition}\n*(Presented at MICCAI 2026 through MICCAI Ambassador Program by Prof. Dr. Pamela Guevara)*\n🔗 [View Poster](https://pronad1.github.io/Personal-Portfolio/acheivement/%5BProsenjit%20Mondol%5D_%5B74%5D_%5BMIRASOL%5D_poster.pdf)\n\n**[3] ${pubs[2].title}**\n🔄 *${pubs[2].venue}*\n⏳ **${pubs[2].status}** — ${pubs[2].authorPosition}\n\n🔗 [Google Scholar](${KB.profiles.googleScholar.url}) · [OpenReview](${KB.profiles.openreview.url}) · [ResearchGate](${KB.profiles.researchgate.url})`;
+        return `**Publications (${pubs.length} papers):**\n\n**[1] ${pubs[0].title}**\n📄 *${pubs[0].venue}*\n✅ **${pubs[0].status}** — ${pubs[0].publisher}\n🔗 [IEEE Xplore](${pubs[0].url})\n\n**[2] ${pubs[1].title}**\n🏛️ *${pubs[1].venue}*\n🇫🇷 **${pubs[1].status}** — ${pubs[1].authorPosition}\n*(Presented at MICCAI 2026 through MICCAI Ambassador Program by Prof. Dr. Pamela Guevara)*\n🔗 [View Poster](https://prijusmondol.github.io/Personal-Portfolio/acheivement/%5BProsenjit%20Mondol%5D_%5B74%5D_%5BMIRASOL%5D_poster.pdf)\n\n**[3] ${pubs[2].title}**\n🔄 *${pubs[2].venue}*\n⏳ **${pubs[2].status}** — ${pubs[2].authorPosition}\n\n🔗 [Google Scholar](${KB.profiles.googleScholar.url}) · [OpenReview](${KB.profiles.openreview.url}) · [ResearchGate](${KB.profiles.researchgate.url})`;
       }
 
       // ── PROJECTS ─────────────────────────────────────────────

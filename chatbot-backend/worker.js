@@ -1,4 +1,4 @@
-/**
+﻿/**
  * Prosen's AI — Cloudflare Worker Backend
  * =========================================
  * Secure serverless proxy for the Gemini API.
@@ -14,7 +14,7 @@
  */
 
 const ALLOWED_ORIGINS = [
-  'https://pronad1.github.io',
+  'https://prijusmondol.github.io',
   'http://127.0.0.1:5500',
   'http://localhost:5500',
   'http://localhost:3000',
@@ -38,8 +38,8 @@ RESPONSE STYLE:
 - For code/technology questions, be specific about what's in the context.
 
 PROFILE LINKS (use exactly these):
-- Portfolio: https://pronad1.github.io/Personal-Portfolio/
-- GitHub: https://github.com/pronad1
+- Portfolio: https://prijusmondol.github.io/Personal-Portfolio/
+- GitHub: https://github.com/prijusmondol
 - LinkedIn: https://www.linkedin.com/in/prosenjit-mondol-615342266/
 - Google Scholar: https://scholar.google.com/citations?user=hidSpYcAAAAJ&hl=en
 - ResearchGate: https://www.researchgate.net/profile/Prosenjit-Mondol-2
@@ -49,7 +49,7 @@ PROFILE LINKS (use exactly these):
 - Kaggle: https://www.kaggle.com/prosenjitmondol
 - YouTube: https://www.youtube.com/@prosen49
 - Email: prosenjit1156@gmail.com
-- CIMILab: https://pronad1.github.io/CIMILab/index.html`;
+- CIMILab: https://prijusmondol.github.io/CIMILab/index.html`;
 
 const GEMINI_MODEL = 'gemini-2.0-flash';
 const MAX_TOKENS = 800;

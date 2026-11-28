@@ -1,4 +1,4 @@
-# Prosen's AI — Deployment & Update Guide
+﻿# Prosen's AI — Deployment & Update Guide
 
 ## Architecture Overview
 
@@ -63,7 +63,7 @@ apiEndpoint: 'https://prosen-ai-api.YOUR-SUBDOMAIN.workers.dev/chat',
 ### 1.7 Add your GitHub Pages domain to ALLOWED_ORIGINS in worker.js
 ```js
 const ALLOWED_ORIGINS = [
-  'https://pronad1.github.io',
+  'https://prijusmondol.github.io',
   // ...
 ];
 ```
@@ -89,7 +89,7 @@ GitHub Pages will automatically rebuild and deploy.
 
 ## Step 3: Verify the Deployment
 
-1. Visit https://pronad1.github.io/Personal-Portfolio/
+1. Visit https://prijusmondol.github.io/Personal-Portfolio/
 2. You should see a blue 🤖 robot button in the bottom-right corner.
 3. Click it → the chat window opens with the welcome message.
 4. Test these questions:
@@ -143,7 +143,7 @@ projects: [
     icon: "🔬",
     description: "What it does.",
     tags: ["Python", "PyTorch"],
-    githubUrl: "https://github.com/pronad1/new-project",
+    githubUrl: "https://github.com/prijusmondol/new-project",
     demoUrl: "https://youtube.com/...",
   },
 ],

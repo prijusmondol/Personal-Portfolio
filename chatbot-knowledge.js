@@ -1,4 +1,4 @@
-// ============================================================
+﻿// ============================================================
 //  Prosen's AI — Structured Knowledge Base
 //  Source: Prosenjit Mondol's portfolio & CV
 //  IMPORTANT: Never invent facts. All data verified from portfolio.
@@ -16,7 +16,7 @@ const PROSENJIT_KB = {
     labRole: "Research Assistant & Lab Systems Coordinator (Remote)",
     email: "prosenjit1156@gmail.com",
     phone: "+880 1315747034",
-    portfolioUrl: "https://pronad1.github.io/Personal-Portfolio/",
+    portfolioUrl: "https://prijusmondol.github.io/Personal-Portfolio/",
     bio: `Prosenjit Mondol is a B.Sc. Computer Science and Engineering student at Patuakhali Science & Technology University (PSTU), Bangladesh, currently on the Dean's List with a CGPA of 3.656/4.00. He serves as a Research Assistant & Lab Systems Coordinator at the Computation Informatics & Machine Intelligence Lab (CIMILab), University of Missouri, USA (Remote), where he works on next-generation machine intelligence and computational systems for data-driven insights, intelligent decision-making, and real-world impact.`,
     openTo: "Research collaborations and opportunities in AI in Health, Health Informatics, HCI, Machine Learning, Image Processing, Computer Vision, and related areas.",
   },
@@ -71,7 +71,7 @@ const PROSENJIT_KB = {
     {
       role: "Research Assistant & Lab Systems Coordinator",
       organization: "Computation Informatics & Machine Intelligence Lab (CIMILab)",
-      orgUrl: "https://pronad1.github.io/CIMILab/index.html",
+      orgUrl: "https://prijusmondol.github.io/CIMILab/index.html",
       location: "University of Missouri, USA (Remote)",
       period: "August 2025 – Present",
       description: "Working on next-generation machine intelligence and computational systems for data-driven insights, intelligent decision-making, and real-world impact. Contributing to research in AI in Health, Medical Image Analysis, and computational informatics.",
@@ -118,7 +118,7 @@ const PROSENJIT_KB = {
       icon: "🧠",
       description: "A cutting-edge medical imaging platform for diagnosing neurological and cardiovascular conditions using advanced deep learning. Integrates brain, spine, heart, and chest imaging pipelines with lesion detection, segmentation, Grad-CAM explainability, and enterprise-grade security.",
       tags: ["PyTorch", "Deep Learning", "Medical AI", "Grad-CAM"],
-      githubUrl: "https://github.com/pronad1/NeuroVision",
+      githubUrl: "https://github.com/prijusmondol/NeuroVision",
       awards: "First Prize at PSTU IT Carnival 2025",
     },
     {
@@ -126,7 +126,7 @@ const PROSENJIT_KB = {
       icon: "🤖",
       description: "AI-powered smart waste management system using Raspberry Pi 3B, computer vision, and IoT. Features YOLO-based real-time waste detection, deep learning classification, live web monitoring, and remote tracking for smart city applications.",
       tags: ["YOLO", "IoT", "Raspberry Pi", "OpenCV"],
-      githubUrl: "https://github.com/pronad1/TrashBot",
+      githubUrl: "https://github.com/prijusmondol/TrashBot",
       demoUrl: "https://youtube.com/shorts/o1WTMZHI7-w",
     },
     {
@@ -134,7 +134,7 @@ const PROSENJIT_KB = {
       icon: "♻️",
       description: "Community-driven sustainability platform built with Flutter 3.x and Firebase. Connects donors with seekers of reusable goods, facilitating a circular economy and reducing waste at a production-ready scale.",
       tags: ["Flutter", "Firebase", "Dart", "Mobile"],
-      githubUrl: "https://github.com/pronad1/Flutter/tree/main/software",
+      githubUrl: "https://github.com/prijusmondol/Flutter/tree/main/software",
       demoUrl: "https://youtu.be/6uswFRk_Srs",
     },
     {
@@ -142,8 +142,8 @@ const PROSENJIT_KB = {
       icon: "🕸️",
       description: "Web-based tool for visualizing and analyzing graphs interactively. Users input adjacency matrices and instantly see graph visualizations alongside analysis results including traversals and shortest paths.",
       tags: ["JavaScript", "Algorithms", "Data Structures", "Web"],
-      githubUrl: "https://github.com/pronad1/Graph-Visualizations",
-      liveUrl: "https://pronad1.github.io/Graph-Visualizations/",
+      githubUrl: "https://github.com/prijusmondol/Graph-Visualizations",
+      liveUrl: "https://prijusmondol.github.io/Graph-Visualizations/",
     },
     {
       name: "Smart Vacuum Cleaner",
@@ -158,14 +158,14 @@ const PROSENJIT_KB = {
       icon: "💼",
       description: "Dynamic job portal connecting job seekers with employers. Features job posting, user authentication, application management, and advanced search functionality using PHP, MySQL, HTML, and JavaScript.",
       tags: ["PHP", "MySQL", "Laravel", "Web"],
-      githubUrl: "https://github.com/pronad1/Web-Project",
+      githubUrl: "https://github.com/prijusmondol/Web-Project",
     },
     {
       name: "Blood Bank Project",
       icon: "🩸",
       description: "Java-based Blood Bank Management System designed to manage and streamline the process of blood donation and distribution. Maintains donor records, blood inventory, and blood requests from hospitals and healthcare institutions.",
       tags: ["Java", "OOP", "Management System", "Healthcare"],
-      githubUrl: "https://github.com/pronad1/Blood_Bank_Project",
+      githubUrl: "https://github.com/prijusmondol/Blood_Bank_Project",
     },
   ],
 
@@ -311,7 +311,7 @@ const PROSENJIT_KB = {
 
   // ── PROFILE LINKS ─────────────────────────────────────────
   profiles: {
-    github: { label: "GitHub", url: "https://github.com/pronad1", handle: "pronad1" },
+    github: { label: "GitHub", url: "https://github.com/prijusmondol", handle: "prijusmondol" },
     linkedin: { label: "LinkedIn", url: "https://www.linkedin.com/in/prosenjit-mondol-615342266/", handle: "prosenjit-mondol" },
     kaggle: { label: "Kaggle", url: "https://www.kaggle.com/prosenjitmondol", handle: "prosenjitmondol" },
     huggingface: { label: "Hugging Face", url: "https://huggingface.co/prosenjit1156", handle: "prosenjit1156" },
@@ -324,8 +324,8 @@ const PROSENJIT_KB = {
     hackerrank: { label: "HackerRank", url: "https://www.hackerrank.com/profile/prosenjit1156", handle: "prosenjit1156" },
     leetcode: { label: "LeetCode", url: "https://leetcode.com/u/prosenjit_mondol/", handle: "prosenjit_mondol" },
     email: { label: "Email", url: "mailto:prosenjit1156@gmail.com", address: "prosenjit1156@gmail.com" },
-    cimilab: { label: "CIMILab", url: "https://pronad1.github.io/CIMILab/index.html" },
-    portfolio: { label: "Portfolio", url: "https://pronad1.github.io/Personal-Portfolio/" },
+    cimilab: { label: "CIMILab", url: "https://prijusmondol.github.io/CIMILab/index.html" },
+    portfolio: { label: "Portfolio", url: "https://prijusmondol.github.io/Personal-Portfolio/" },
   },
 
   // ── RECENT NEWS ───────────────────────────────────────────
