@@ -34,6 +34,15 @@
         "created_at": "2026-12-13T13:56:33.000Z"
       },
       {
+        "id": "news-icrpset",
+        "date": "Dec 2026",
+        "title": "Presented research paper 'An Explainable and Actionable Machine Learning Framework for VLSI Power and Delay Prediction' at ICRPSET 2026, University of Rajshahi, Bangladesh.",
+        "content": "Dec 2026: Co-authored and presented 'An Explainable and Actionable Machine Learning Framework for VLSI Power and Delay Prediction' at the 2026 International Conference on Recent Progresses in Science, Engineering and Technology (ICRPSET 2026), University of Rajshahi, Bangladesh (8–9 December 2026).",
+        "status": "published",
+        "display_order": 1,
+        "created_at": "2026-12-13T14:14:22.000Z"
+      },
+      {
         "id": "news-1",
         "date": "Sep 2026",
         "title": "Physically Presented at MICCAI 2026 — Strasbourg, France! Paper presented at the 3rd MiRASOL Workshop, MICCAI 2026 through the MICCAI Ambassador Program. Prof. Dr. Pamela Guevara personally presented our poster.",
@@ -221,6 +230,21 @@
         "year": 2026,
         "display_order": 2,
         "created_at": "2026-11-15T12:34:40.271Z"
+      },
+      {
+        "id": "pub-4",
+        "title": "An Explainable and Actionable Machine Learning Framework for VLSI Power and Delay Prediction",
+        "venue": "2026 International Conference on Recent Progresses in Science, Engineering and Technology (ICRPSET 2026), Faculty of Engineering, University of Rajshahi, Bangladesh",
+        "status": "Presented",
+        "publisher": "IEEE",
+        "url": "",
+        "author_position": "Co-Author (2026)",
+        "poster_url": "",
+        "openreview_url": "",
+        "notes": "Presented at ICRPSET 2026 (8–9 December 2026, University of Rajshahi). Combines multi-model ML (MLP R² = 0.905 for delay, 0.479 for power), SHAP explainability, an 86.4%-precision high-delay design rule, counterfactual recourse, Pareto power–delay optimization, cross-PVT evaluation, and split conformal calibration (89.0% coverage).",
+        "year": 2026,
+        "display_order": 3,
+        "created_at": "2026-12-13T14:14:22.000Z"
       }
     ],
     "projects": [

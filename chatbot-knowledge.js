@@ -109,6 +109,14 @@ const PROSENJIT_KB = {
       url: "https://lnkd.in/p/eATAveAT",
       notes: "Presented (Paper ID: 204) at ICECE 2026 (BUET, Dhaka, Bangladesh, 10–12 Dec 2026). Explores a heterogeneous ensemble of three 3D deep learning architectures with an optimized fusion strategy for ischemic stroke lesion segmentation on multimodal MRI data. Supervised by Samrat Kumar Dey and Arpita Howlader.",
     },
+    {
+      id: 4,
+      title: "An Explainable and Actionable Machine Learning Framework for VLSI Power and Delay Prediction",
+      venue: "2026 International Conference on Recent Progresses in Science, Engineering and Technology (ICRPSET 2026), Faculty of Engineering, University of Rajshahi, Bangladesh",
+      status: "Presented",
+      authorPosition: "Co-Author (2026)",
+      notes: "Presented at ICRPSET 2026 (8–9 Dec 2026, University of Rajshahi). Combines multi-model regression (MLP R² = 0.905 for delay, 0.479 for power), SHAP explainability, an 86.4%-precision high-delay design rule, counterfactual recourse, Pareto power–delay analysis, cross-PVT evaluation, and split conformal calibration (89.0% coverage).",
+    },
   ],
 
   // ── PROJECTS ──────────────────────────────────────────────
@@ -331,6 +339,7 @@ const PROSENJIT_KB = {
   // ── RECENT NEWS ───────────────────────────────────────────
   recentNews: [
     "Dec 2026: Presented research paper 'DSANet: A Grid-Search Optimized Heterogeneous Ensemble for Ischemic Stroke Lesion Segmentation' (Paper ID: 204) at ICECE 2026, BUET, Dhaka, Bangladesh (10–12 Dec 2026).",
+    "Dec 2026: Co-authored and presented 'An Explainable and Actionable Machine Learning Framework for VLSI Power and Delay Prediction' at ICRPSET 2026, University of Rajshahi, Bangladesh (8–9 Dec 2026).",
     "Nov 2026: Research paper 'DSANet: A Grid-Search Optimized Heterogeneous Ensemble for Ischemic Stroke Lesion Segmentation' officially accepted at ICECE 2026, BUET! LinkedIn announcement: https://lnkd.in/p/eATAveAT",
     "Sep 2026: Physically Presented at MICCAI 2026 — Strasbourg, France! Paper presented at the 3rd MiRASOL Workshop, MICCAI 2026 through the MICCAI Ambassador Program. Prof. Dr. Pamela Guevara personally presented our poster.",
     "Aug 2026: Paper 'A Deep Learning Approach to Bangla License Plate Text Extraction using Easy OCR' (ICPECCII 2026) is now available on IEEE Xplore.",
