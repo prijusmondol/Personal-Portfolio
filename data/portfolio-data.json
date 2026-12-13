@@ -1,4 +1,4 @@
-﻿{
+{
   "version": "1.0",
   "updated_at": "2026-11-15T14:14:12.728Z",
   "tables": {
@@ -24,6 +24,15 @@
       }
     ],
     "news": [
+      {
+        "id": "news-0",
+        "date": "Dec 2026",
+        "title": "Presented research paper 'DSANet: A Grid-Search Optimized Heterogeneous Ensemble for Ischemic Stroke Lesion Segmentation' (Paper ID: 204) at ICECE 2026, BUET, Dhaka, Bangladesh.",
+        "content": "Dec 2026: Presented research paper 'DSANet: A Grid-Search Optimized Heterogeneous Ensemble for Ischemic Stroke Lesion Segmentation' (Paper ID: 204) at the 14th International Conference on Electrical and Computer Engineering (ICECE 2026), BUET, Dhaka, Bangladesh (10–12 December 2026).",
+        "status": "published",
+        "display_order": 0,
+        "created_at": "2026-12-13T13:56:33.000Z"
+      },
       {
         "id": "news-1",
         "date": "Sep 2026",
@@ -202,13 +211,13 @@
         "id": "pub-3",
         "title": "DSANet: A Grid-Search Optimized Heterogeneous Ensemble for Ischemic Stroke Lesion Segmentation",
         "venue": "14th International Conference on Electrical and Computer Engineering (ICECE 2026), BUET, Dhaka, Bangladesh",
-        "status": "Under Review",
+        "status": "Presented",
         "publisher": "",
-        "url": "",
+        "url": "https://lnkd.in/p/eATAveAT",
         "author_position": "First Author (2026)",
-        "poster_url": "",
+        "poster_url": "acheivement/ICECE 2026.pdf",
         "openreview_url": "",
-        "notes": "Submitted to ICECE 2026 at BUET. Currently under review as of November 2026.",
+        "notes": "Presented (Paper ID: 204) at the 14th International Conference on Electrical and Computer Engineering (ICECE 2026), held at BUET, Dhaka, Bangladesh (10–12 December 2026).",
         "year": 2026,
         "display_order": 2,
         "created_at": "2026-11-15T12:34:40.271Z"
