@@ -1,0 +1,47 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[margin=0.8in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\usepackage{titlesec}
+
+\definecolor{navy}{RGB}{15, 23, 42}
+\titleformat{\section}{\normalsize\bfseries\uppercase\color{navy}}{}{0em}{}[\vspace{-0.45em}\rule{\linewidth}{0.4pt}]
+\titlespacing*{\section}{0pt}{8pt}{4pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4.5pt}
+\pagestyle{empty}
+
+\begin{document}
+
+\begin{center}
+    {\Large \textbf{\color{navy} Research Statement}}\\[3pt]
+    \textbf{Prosenjit Mondol} \quad$\cdot$\quad B.Sc.\ in Computer Science \& Engineering, PSTU\\
+    Research Software Engineer \& Lab Systems Coordinator, CIMILab, University of Missouri, USA\\
+    \href{mailto:prosenjit1156@gmail.com}{prosenjit1156@gmail.com} \quad$\cdot$\quad \href{https://prijusmondol.github.io/Personal-Portfolio/}{prijusmondol.github.io}
+\end{center}
+
+\section*{Research Vision}
+While modern machine learning achieves strong accuracy on curated benchmarks, high-stakes deployment in clinical healthcare, electronic design automation (EDA), and edge environments requires models that are \textbf{compute-efficient, explainable, and uncertainty-aware}. My research focuses on bridging theoretical rigor with practical reliability—designing resource-conscious architectures that provide interpretable explanations, calibrated confidence bounds, and actionable decision support under real-world distribution shifts.
+
+\section*{Prior and Ongoing Research}
+
+\textbf{Compute-Efficient Medical Imaging.}
+At the \textit{Computation Informatics \& Machine Intelligence Lab (CIMILab)} and PSTU, I develop lightweight diagnostic models for resource-constrained clinical settings. As first author of \textit{``A Sensitivity-Gated Cascade for Compute-Efficient Spinal Lesion Detection in Resource-Constrained Settings''} (\textit{MICCAI 2026 MIRASOL Workshop, LNCS 17264}), I proposed a staged cascade for high-sensitivity screening without multi-GPU overhead. Extending this line, as first author of \textit{``DSANet: A Grid-Search Optimized Heterogeneous Ensemble for Ischemic Stroke Lesion Segmentation''} (\textit{ICECE 2026}), I coupled a custom 2.78M-parameter residual-attention network (DERNet) with SegResNet and Attention U-Net via constrained grid-search fusion, achieving \textbf{0.8780 micro DSC} and \textbf{0.9279 recall} on ISLES 2022 in \textbf{3.40\,s/scan} within \textbf{0.88\,GB} VRAM. I also built \textit{NeuroVision AI}, a multi-modal diagnostic platform with Grad-CAM explainability (\textbf{1st Prize}, PSTU IT Carnival 2025).
+
+\textbf{Explainable and Uncertainty-Aware ML.}
+In \textit{``An Explainable and Actionable Machine Learning Framework for VLSI Power and Delay Prediction''} (\textit{ICRPSET 2026}), we moved beyond black-box power--performance--area estimation ($R^2 = 0.905$ for delay) by unifying \textbf{SHAP} attribution, an \textbf{86.4\%-precision} high-delay design rule, \textbf{counterfactual recourse}, \textbf{Pareto-front} trade-off analysis, cross-PVT corner evaluation, and \textbf{split conformal calibration} (raising interval coverage from 60.2\% to \textbf{89.0\%}).
+
+\textbf{Lightweight Vision and Edge Deployment.}
+In \textit{``A Deep Learning Approach to Bangla License Plate Text Extraction using Easy OCR''} (\textit{ICPECCII 2026, IEEE Xplore}), we paired YOLOv26 with a dual-candidate fuzzy post-processing pipeline, reaching \textbf{99.48\% test accuracy} for real-time edge use, alongside embedded IoT systems such as \textit{TrashBot} (YOLO on Raspberry Pi 3B).
+
+\section*{Future Research Agenda}
+My graduate research will pursue two tightly coupled directions:
+\begin{itemize}[leftmargin=1.3em, itemsep=2pt, topsep=2pt, parsep=0pt]
+    \item \textbf{Vision--Language and Agentic AI for Healthcare:} Advancing single-task medical imaging models into multimodal, reasoning-capable clinical assistants that unify imaging, structured health records, and domain-adapted LLMs with verifiable explanations and calibrated uncertainty.
+    \item \textbf{Trustworthy Edge and Cyber-Physical Intelligence:} Extending conformal prediction, cross-domain/PVT robustness, and compact architectures to \textbf{IoT security}, \textbf{VLSI/EDA optimization}, and \textbf{human-centered decision support}.
+\end{itemize}
+
+\end{document}
