@@ -374,6 +374,50 @@
       color: #78350f;
     }
 
+    .research-interests-card {
+      margin-top: 18px;
+      padding: 16px 20px;
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--blue);
+      border-radius: 0 10px 10px 0;
+    }
+
+    .research-interests-title {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .research-interests-list {
+      margin: 0 0 12px 18px;
+      padding: 0;
+      font-size: 0.86rem;
+      line-height: 1.6;
+      color: var(--text-secondary);
+    }
+
+    .research-interests-list li {
+      margin-bottom: 6px;
+    }
+
+    .research-interests-list li strong {
+      color: var(--navy);
+    }
+
+    .research-collab-note {
+      font-size: 0.84rem;
+      color: #78350f;
+      background: #fefce8;
+      border-left: 3px solid var(--gold);
+      padding: 8px 12px;
+      border-radius: 0 6px 6px 0;
+    }
+
     /* Badge-style profile links (Azmine-inspired) */
     .profile-links {
       display: flex;
@@ -2284,8 +2328,6 @@
     <section id="about">
       <div class="about-grid">
         <div>
-          <div class="about-badge"><i class="fa-solid fa-circle" style="color:#22c55e;font-size:0.55rem;"></i> Open to
-            Collaborations &amp; Research Opportunities</div>
           <h1 class="about-greeting">Hi, I'm <span>Prosenjit Mondol</span> 👋</h1>
           <p class="about-bio">
             I am pursuing a B.Sc. in Computer Science and Engineering at
@@ -2304,23 +2346,50 @@
             trustworthy and stable decision-making in real-world settings characterized by distribution shift and model
             uncertainty.
           </p>
+          <p class="about-bio">
+            I strongly resonate with the words of the famous American baseball player Babe Ruth, who said,
+            <em>"It's hard to beat a person who never gives up."</em>
+          </p>
 
-          <div class="about-open">
-            <strong>🤝 Open to:</strong> Research collaborations and opportunities in
-            <strong>AI in Health, Health Informatics, HCI, Machine Learning, Image Processing, Computer Vision</strong>,
-            and related areas.
-            Feel free to email me at
-            <a href="mailto:prosenjit1156@gmail.com" style="color:#b45309;font-weight:600;">prosenjit1156@gmail.com</a>
+          <div class="research-interests-card">
+            <div class="research-interests-title">
+              <i class="fa-solid fa-microscope" style="color:var(--blue);"></i> Research Interests
+            </div>
+            <ul class="research-interests-list">
+              <li>
+                <strong>AI in Health &amp; Medical Imaging:</strong> Deep learning and computer vision for clinical
+                decision support, ischemic stroke and spinal lesion segmentation/detection, and resource-constrained
+                health informatics.
+              </li>
+              <li>
+                <strong>Explainable AI (XAI) &amp; Trustworthy ML:</strong> Interpretable modeling (SHAP), uncertainty
+                quantification (conformal prediction), counterfactual recourse, and model robustness under distribution
+                shift.
+              </li>
+              <li>
+                <strong>Large Language Models (LLMs) &amp; Agentic AI:</strong> Autonomous multi-agent reasoning
+                systems, goal-directed workflows, and domain-adapted LLM applications.
+              </li>
+              <li>
+                <strong>ML for VLSI &amp; Electronic Design Automation (EDA):</strong> Actionable, PVT-aware circuit
+                power and timing/delay prediction, Pareto-front optimization, and early-stage design intelligence.
+              </li>
+              <li>
+                <strong>IoT Security &amp; Human-Computer Interaction (HCI):</strong> AI-driven anomaly and intrusion
+                detection for cyber-physical/IoT systems alongside human-centered intelligent interfaces.
+              </li>
+            </ul>
           </div>
 
           <div class="interest-tags">
             <span class="interest-tag">🧠 AI in Health</span>
+            <span class="interest-tag">🔍 Explainable AI (XAI)</span>
+            <span class="interest-tag">🤖 Agentic AI &amp; LLMs</span>
+            <span class="interest-tag">👁️ Computer Vision &amp; Medical Imaging</span>
+            <span class="interest-tag">⚡ ML for VLSI / EDA</span>
+            <span class="interest-tag">🛡️ IoT Security</span>
             <span class="interest-tag">🏥 Health Informatics</span>
-            <span class="interest-tag">👁️ Computer Vision</span>
-            <span class="interest-tag">🖼️ Image Processing</span>
-            <span class="interest-tag">🤖 Machine Learning</span>
             <span class="interest-tag">🖥️ HCI</span>
-            <span class="interest-tag">📊 Data Science</span>
           </div>
 
           <div class="profile-links">
